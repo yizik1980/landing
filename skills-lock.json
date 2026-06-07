@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "israeli-ui-design-system": {
+      "source": "skills-il/localization",
+      "sourceType": "github",
+      "computedHash": "791d9e8d2e0a2f4265b254bd846df5617e54429be410f6c1d7f700a7a23f8b12"
+    }
+  }
+}
