@@ -154,6 +154,23 @@ export default function App() {
         {/* ══ LEFT ══ */}
         <main className="left-panel" aria-label="מידע על השירות">
 
+          {/* floating decorations */}
+          <div className="deco deco-wa" aria-hidden="true">
+            <div className="deco-wa-icon">💬</div>
+            <div>
+              <div style={{ fontWeight: 800, color: '#1eb954', fontSize: '0.72rem' }}>✓ Confirmed</div>
+              <div style={{ color: '#6b7c96', fontSize: '0.68rem' }}>לקוח חדש נשלח!</div>
+            </div>
+          </div>
+
+          <div className="deco deco-stat" aria-hidden="true">
+            <div>
+              <div className="deco-stat-num">↑ 3×</div>
+              <div className="deco-stat-label">יותר פניות</div>
+            </div>
+            <div style={{ fontSize: '1.6rem' }}>📈</div>
+          </div>
+
           <div className="panel-top">
             <div className="logo">⚡ יזיק | דפי נחיתה</div>
             <div className="badge">
@@ -192,8 +209,6 @@ export default function App() {
 
         </main>
 
-        {/* DIVIDER */}
-        <div className="panel-divider" aria-hidden="true" />
 
         {/* ══ RIGHT ══ */}
         <ContactPanel />
